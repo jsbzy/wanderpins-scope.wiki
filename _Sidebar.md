@@ -9,3 +9,6 @@
 - [Releases](Releases)
 - [Decisions](Decisions)
 - [Notes](Notes)
+
+**Reference**
+- [Pricing references](Pricing-References)
