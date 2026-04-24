@@ -4,7 +4,7 @@
 
 ## Overview
 
-WanderPins Pro is a paid supporter tier. It unlocks offline maps, a visible Pro badge, and unlimited Scouting and Trips. Pricing is annual or lifetime.
+WanderPins exists to help people share the places they love privately, with people they trust. Going Pro supports that mission — and unlocks offline map downloads, a visible Pro badge, and unlimited Scouting and Trips, with more landing over time.
 
 ## Free vs Pro
 
@@ -39,7 +39,7 @@ Modal. Three pricing cards, restore purchases, Privacy + Terms links, dismiss bu
 
 ### Pro badge
 
-- Small mark next to the username
+- Small mark next to the username — marks you as a supporter
 - Shows on: profile header, pin detail, comments, follower list, notifications
 - Map: Pro pins render a subtly different color (TBD — warmer accent, one treatment across the board)
 - No crowns, no gold, no animations
@@ -54,12 +54,10 @@ Required by Apple. Button in Settings. Auto-attempt on fresh install with the sa
 
 ## Pricing — three options
 
-Leaning A or C. No monthly.
-
 **A — Simple supporter** (recommended)
 Annual $39/yr + Founder Lifetime $99 (first 100 buyers or 90 days)
 
-**B — Three-tier, Strava-style**
+**B — Three-tier**
 Monthly $4.99 + Annual $39/yr + Founder Lifetime $99
 
 **C — Founder-first**
