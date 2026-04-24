@@ -20,7 +20,8 @@ Alive on the backlog, not actively sequenced. Mix of "will probably do" and "may
 
 - Pin Upgrades (manual pin, visibility tiers, amalgamated cards)
 - DB Refactor (pulled in when Engagement Loop needs it)
-- Offline Mode & Export (tile packs fold into Pro v0)
+- Offline Mode (cached pins + tile packs; tile packs fold into Pro v0)
+- Data Export (GPX / JSON — always free, users should always own their data)
 - Web Refresh & Deep Links
 - Strava / AllTrails
 - Grouped Pins

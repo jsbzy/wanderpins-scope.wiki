@@ -15,6 +15,8 @@ Positioning: closer to Strava or Obsidian Catalyst than Yelp Premium. Subtle sta
 - **Unlimited Scouting** — lifts the 10-scout cap on free
 - **Unlimited Trips** — lifts the 3-trip cap when Trips ships
 
+**Not Pro:** Data export (GPX / JSON). Users always own their own data and can export it free. See [Roadmap](Roadmap) "Later" section.
+
 ## Free caps (new)
 
 - Scouting: 10 max
