@@ -1,6 +1,6 @@
 # WanderPins Pro
 
-**Status:** Next up after Scout Pins.
+**Status:** 
 
 ## Overview
 
