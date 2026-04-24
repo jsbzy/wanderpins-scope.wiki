@@ -18,7 +18,7 @@ WanderPins exists to help people share the places they love privately, with peop
 | Pro badge | No | Yes |
 | Data export (GPX / JSON) | Yes | Yes |
 
-Export stays free. Users always own their data.
+
 
 ## UX
 
