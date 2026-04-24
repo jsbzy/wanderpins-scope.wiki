@@ -117,16 +117,8 @@ See [Pricing References](Pricing-References) for the full breakdown of each.
 
 ## Tech
 
-- **RevenueCat** wraps StoreKit + Play Billing.
-- Entitlement lives in RevenueCat, not a DB column. Webhook to `subscription_status` cache for server-side checks.
-- **Offline cache** already works via React Query persistence (currently caches everything the user has access to). To implement the own-vs-network split, we'd tag cached records by ownership and gate network-pin hydration on entitlement. Tile packs use `@rnmapbox/maps` OfflineManager, new UI for region selection.
-- **Scout 10-cap.** Client-side check + Postgres trigger as backstop.
+- 
 
 ## Open decisions
 
-1. Pricing: A, B, or C?
-2. Tile packs in v0 (beta) or slip to v0.1?
-3. Map color treatment for Pro pins: yes or no?
-4. Retire "Buy us a coffee" button when Pro ships?
-5. Scout 10-cap: grandfather existing users or enforce immediately?
-6. Founder Lifetime mechanics: 100 buyers, 90 days, or first-to-hit?
+
