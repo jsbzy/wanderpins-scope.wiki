@@ -4,7 +4,7 @@
 
 ## Overview
 
-WanderPins exists to help people share the places they love privately, with people they trust. It's 100% user-supported. No investors, no advertisers. Subscribing to Pro keeps it that way, and gives you offline map downloads, a visible Pro badge, and unlimited Scouting and Trips, with more landing over time.
+WanderPins exists to help people share the places they love privately, with people they trust. It's 100% user-supported. No investors, no advertisers. Subscribing to Pro keeps it that way, and gives you offline access to your network's pins, downloadable map regions, a visible Pro badge, and unlimited Scouting and Trips, with more landing over time.
 
 ## Free vs Pro
 
@@ -13,10 +13,13 @@ WanderPins exists to help people share the places they love privately, with peop
 | Pin creation, map, comments, likes, sharing | Yes | Yes |
 | Scouting | 10 max | Unlimited |
 | Trips (when Trips ships) | 3 max | Unlimited |
-| Offline cached pins | Yes | Yes |
-| Offline tile packs (download a region) | No | Yes (beta) |
+| Your own pins, offline | Yes | Yes |
+| Your network's pins, offline | No | Yes |
+| Downloadable map tile packs | No | Yes (beta) |
 | Pro badge | No | Yes |
 | Data export (GPX / JSON) | Yes | Yes |
+
+**Principle:** users always have offline access to their own content. You never pay to see what you created. Pro extends offline access to your network and to downloadable map imagery.
 
 
 
@@ -33,9 +36,14 @@ All four touchpoints open the same Pro screen: the three pricing options, purcha
 
 ## Pro Features
 
-### Offline map downloads
+### Offline experience
 
-The day-one Pro feature. Download a region of the map so it works offline when cell service drops. Cached pin data is already available offline for everyone at no cost; tile packs (the actual map imagery) are the Pro unlock. Ships as a beta at launch to give us time to refine the region-selection and storage UX before making it a headline feature.
+Your own pins always work offline. That's core to "you own your data" — you should never need to pay to access what you created.
+
+Pro extends the offline experience in two ways:
+
+- **Your network's pins cached offline.** See the pins your friends have shared with you even when cell service drops. Free accounts need a connection to load network content.
+- **Downloadable map tile packs.** Select a region, download the map imagery, use the full map offline anywhere. Ships as beta at launch to give us time to refine the region-selection and storage UX.
 
 ### Pro badge
 
@@ -64,7 +72,7 @@ Founder Lifetime $99 uncapped + Annual $49/yr
 
 - **RevenueCat** wraps StoreKit + Play Billing.
 - Entitlement lives in RevenueCat, not a DB column. Webhook to `subscription_status` cache for server-side checks.
-- **Offline cache** already works via React Query persistence. Tile packs use `@rnmapbox/maps` OfflineManager, new UI for region selection.
+- **Offline cache** already works via React Query persistence (currently caches everything the user has access to). To implement the own-vs-network split, we'd tag cached records by ownership and gate network-pin hydration on entitlement. Tile packs use `@rnmapbox/maps` OfflineManager, new UI for region selection.
 - **Scout 10-cap.** Client-side check + Postgres trigger as backstop.
 
 ## Open decisions

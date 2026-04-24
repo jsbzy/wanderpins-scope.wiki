@@ -2,6 +2,46 @@
 
 How other apps in our space frame and price their paid tiers. For when we're making calls on WanderPins Pro.
 
+## Model archetypes
+
+Stepping back from specific apps, there are five distinct business-model patterns in the category:
+
+### 1. Utility-gate subscription
+
+Free tier is a teaser. Paid tier unlocks features the user actually needs (offline maps, unlimited saves, advanced planning). Recurring annual revenue. Most common in the category.
+
+Examples: AllTrails Plus, Strava, Komoot, Trailforks, The Dyrt PRO, onX Premium.
+
+### 2. Multi-tier matrix
+
+Two paid tiers with different depth. Entry tier for casual users, premium tier for power users / specialists. Feature-comparison table drives conversion.
+
+Examples: AllTrails Plus + Peak, onX Offroad Premium + Elite.
+
+### 3. Supporter license (identity)
+
+Fixed one-time or small recurring fee. You get a badge, early access, community perks. No utility gating. Product is fully functional for free users; Pro is about being part of the project.
+
+Examples: Obsidian Catalyst ($25 one-time).
+
+### 4. Nonprofit donation (identity, tiered)
+
+User donates at their chosen level (monthly or one-time). Identity scales with contribution; product does not. Pure mission/supporter framing because the org is actually a nonprofit.
+
+Examples: Signal ($5/$10/$20 per month, each unlocks a different badge).
+
+### 5. Media / content bundle
+
+Subscription app bundled into a larger media brand. Access includes articles, video, other sister apps.
+
+Examples: Gaia GPS in Outside+, Trailforks in Outside+.
+
+### Where WanderPins Pro fits
+
+A hybrid of #1 (utility-gate: offline + unlimited caps are real features) and #3 (supporter license: the mission framing, Pro badge, "keep WanderPins user-supported" language). Our closest real analog doesn't exist in the outdoor category. Obsidian is the spiritual parent. Signal is the voice match but a nonprofit so not directly transferable.
+
+---
+
 ## AllTrails
 
 Two paid tiers. Annual-only, 7-day free trial on both. [alltrails.com/plus](https://www.alltrails.com/plus)
@@ -187,21 +227,25 @@ Two ideas worth considering for WanderPins Pro:
 | Obsidian Catalyst | $25 one-time | Catalyst | — | Yes | Yes | Yes, explicitly |
 | Signal | $5/$10/$20 per month | Donation | — | — | Yes (tiered) | Yes, explicitly (nonprofit) |
 
-### Naming convention is split
+### Naming conventions in use
 
-No dominant convention in the outdoor category:
+No dominant convention in the outdoor category.
 
-- **Plus** (AllTrails) — soft, accessible
-- **Peak** (AllTrails) — branded, poetic
-- **Pro** (Trailforks, The Dyrt) — generic, utility-forward
-- **Subscription** (Strava) — neutral, least branded
-- **Premium** (onX, Komoot) — corporate-bland
-- **Elite** (onX) — aspirational, hierarchical
-- **Membership** (onX umbrella term) — community-forward, identity over transaction
-- **Catalyst** (Obsidian) — mission-aligned (supporter license)
-- **Donation** (Signal, nonprofit) — pure supporter framing
+| Name | Used by | Flavor |
+|---|---|---|
+| **Plus** | AllTrails | Soft, accessible, Apple-family-of-products vibe |
+| **Peak** | AllTrails | Branded, poetic; reserved for premium tier |
+| **Pro** | Trailforks, The Dyrt | Generic, utility-forward, industry default |
+| **Premium** | onX, Komoot | Corporate-bland, safe |
+| **Elite** | onX | Aspirational, hierarchical, reserved for top tier |
+| **Subscription** | Strava | Neutral, least branded, most honest |
+| **Membership** | onX umbrella | Community-forward, identity over transaction |
+| **Catalyst** | Obsidian | Mission-aligned (literally "supporter license") |
+| **Donation** | Signal | Pure supporter framing (nonprofit only) |
+| **Supporter** | *(unused in this set)* | Direct, honest, mission-aligned |
+| **Member** | *(loose usage, onX implicitly)* | Community, continuity, belonging |
 
-We have real freedom on naming. See the Pro page for what we choose.
+Naming is wide open for us. Current doc uses **Pro** as a placeholder. Strongest candidates given our mission framing: **Supporter**, **Member / Membership**, **Plus**.
 
 ## What this suggests for us
 
