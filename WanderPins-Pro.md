@@ -62,9 +62,9 @@ When Trips ships (as a free feature), every account can build up to 3 Trips. Pro
 Keep it simple. Two options; annual comes with a discount.
 
 - **Annual:** $79.99/yr (works out to $6.67/month, billed once a year)
-- **Monthly:** $9.99/mo
+- **Monthly:** $9.99/mo ($119.88/yr if paid monthly)
 
-Annual saves about 33%. Prices shown are an example anchor, not final.
+Annual saves about $40 a year, roughly 33% off. Prices shown are an example anchor, not final.
 
 ### Other options under consideration
 
