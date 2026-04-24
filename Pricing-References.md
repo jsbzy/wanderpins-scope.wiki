@@ -94,6 +94,45 @@ One thing to avoid: "PRO" all-caps. Reads loud/shouty and fights a mission-forwa
 - **Tone:** lifestyle + content ecosystem. "Fuel your adventures."
 - **Takeaway for us:** not a comparable model. They're part of a media company and bundle that in.
 
+## Signal (most aligned with our voice)
+
+Signal is a nonprofit, so "donate" replaces "subscribe," but the UX pattern is dead-on to what we're aiming for.
+
+### The framing
+
+Header: **"Proudly Nonprofit"**
+Subhead: **"Donate to support private messaging. Keep Signal independent and ad-free."**
+
+Notice how close this is to our current Pro overview. "Keep Signal independent and ad-free" is almost word-for-word our "100% user-supported. No investors, no advertisers."
+
+### The mechanics
+
+- **One-time vs Monthly toggle** at the top. User picks their cadence.
+- **Three donation levels, each with a different badge:**
+  - $5/mo → Signal Star badge (green star icon)
+  - $10/mo → Signal Planet badge (planet icon)
+  - $20/mo → Signal Sun badge (sun/heart icon)
+- All tiers get the same product. The only difference is **which badge identifies you** in the app.
+- "Read more" link for the mission context.
+- Single "Continue" CTA below the tiers.
+
+### What's elegant about this
+
+- **No feature gating between tiers.** Every supporter gets the same product. Higher contribution = different badge, not more features.
+- **Identity as the only differentiator.** Avoids the "did I get enough value for my money" mental math. You're choosing how much you want to support.
+- **Beautiful badge illustrations.** Hex-framed icons with distinct color palettes per tier. Feels collectible and playful without being gamified.
+- **One-time AND recurring.** Doesn't force supporters into a subscription. Accommodates different support styles.
+
+### Takeaway for us
+
+Signal is the strongest template we've seen for matching our voice. They've solved the "how do you ask for money while staying mission-aligned" problem in a way that feels honest and non-extractive.
+
+Two ideas worth considering for WanderPins Pro:
+
+1. **Tiered badges as identity, not as feature gates.** Right now our three pricing options (A/B/C) differ on schedule and price. Signal's model suggests a fourth option: **tiered badges where every supporter gets the same offline maps, unlimited Scouting, etc., but the badge scales with contribution.** A $5/mo Scout-badge supporter and a $20/mo Founder-badge supporter both get the same app utility. The badge is the thank-you.
+
+2. **One-time alongside recurring.** Signal lets you give once or monthly with a single toggle. We've proposed annual + lifetime. Adding a one-time donation option (e.g., "Buy us a round" at $5 or $25) could capture support from users who don't want a subscription commitment.
+
 ## Obsidian Catalyst (most relevant to our framing)
 
 - **Price:** $25 one-time. Called a "Supporter License."
@@ -115,6 +154,7 @@ One thing to avoid: "PRO" all-caps. Reads loud/shouty and fights a mission-forwa
 | Komoot | ~€59.99/yr | Premium | — | No | No | No |
 | Gaia (Outside+) | bundled | — | — | No | No | No |
 | Obsidian Catalyst | $25 one-time | Catalyst | — | Yes | Yes | Yes, explicitly |
+| Signal | $5/$10/$20 per month | Donation | — | — | Yes (tiered) | Yes, explicitly (nonprofit) |
 
 ### Naming convention is split
 
@@ -132,7 +172,7 @@ We have real freedom on naming. See the Pro page for what we choose.
 ## What this suggests for us
 
 1. **The Dyrt is the closest direct comp at $59.99/yr.** Same audience, same app model (crowdsourced camping data, offline needs, trip planning). Our proposed $39/yr undercuts them by ~30%, which is a deliberate positioning choice: accessibility + supporter framing.
-2. **Outdoor apps don't do supporter tiers.** Our mission-forward framing is genuinely differentiated. The Dyrt, AllTrails, Strava, Komoot all do pure feature-gate utility pitches. Obsidian Catalyst is the only one doing what we want to do, and they're not even in our category.
+2. **Outdoor apps don't do supporter tiers.** Our mission-forward framing is genuinely differentiated. The Dyrt, AllTrails, Strava, Komoot all do pure feature-gate utility pitches. Obsidian Catalyst and Signal (nonprofit) are the only ones doing what we want to do, and neither is in our category.
 3. **Price anchors:** $35.99 (AllTrails Plus) is low. $59.99 (The Dyrt) is mid. $79.99 (Strava / AllTrails Peak) is high. Our $39/yr sits at the accessible end.
 4. **Trial is universal.** Everyone offers 7–30 days. If we don't, we're unusual. Worth strongly considering a 7-day or 14-day trial.
 5. **Naming convention is wide open.** Pro, Plus, Premium, Subscription, Peak, Catalyst are all in use. We can pick whatever fits our story.
@@ -142,6 +182,7 @@ We have real freedom on naming. See the Pro page for what we choose.
    - **Google Pay / Apple Pay first** as primary CTA (The Dyrt pattern).
 7. **Founder Lifetime at $99** is high vs Obsidian's $25 Catalyst but below AllTrails Peak annual. Defensible for a lifetime if we keep the 100-buyer or 90-day cap tight.
 8. **Tier counts:** most outdoor apps are single-tier. AllTrails is the exception with Plus + Peak. Trailforks has a "with Outside+" bundle. For us, one tier at launch keeps the story simple. The Obsidian-style split (Supporter one-time + Pro annual) is a later move.
+9. **Signal's tiered-badge model is worth considering.** Every supporter gets the same product; the badge scales with contribution. Removes the "did I get enough value" mental math and makes paying feel like joining, not transacting.
 
 ## Open question
 
