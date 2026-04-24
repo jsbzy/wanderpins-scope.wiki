@@ -20,37 +20,34 @@ WanderPins exists to help people share the places they love privately, with peop
 
 
 
-## UX
+## Pro Onboarding
 
-### Where the paywall shows up
+Pro shows up at natural moments throughout the app, never as a block. The free experience stays full; these are just the places users will notice Pro exists.
 
-Four surfaces, none extractive:
+- **Settings row.** An always-visible "Upgrade to Pro" row in Settings. A low-key entry point for anyone curious.
+- **Offline feature.** Tapping "Download this region" to use the map offline opens the Pro screen. The most direct value-to-Pro link.
+- **Signup upsell.** A soft, dismissable Pro introduction after signup. Never blocks onboarding.
+- **Profile CTA.** A small "Become a supporter" link on your own profile. Subtle, mission-flavored.
 
-1. **Settings.** Passive "Upgrade to Pro" row, always visible.
-2. **Offline feature.** Tap "Download this region" to trigger the paywall. The most direct value-to-paywall link.
-3. **Onboarding.** Soft upsell post-signup, dismissable.
-4. **Profile.** Subtle "Become a supporter" CTA on own profile.
+All four touchpoints open the same Pro screen: the three pricing options, purchase via native App Store or Google Play Billing, and a Restore Purchases option for existing subscribers on a new device. Never promoted: creating pins, sharing, following, commenting, liking.
 
-Never paywalled: creating pins, sharing, following, commenting, liking.
+## Pro Features
 
-### Paywall screen
+### Offline map downloads
 
-Modal. Three pricing cards, restore purchases, Privacy + Terms links, dismiss button. Paper design needed.
+The day-one Pro feature. Download a region of the map so it works offline when cell service drops. Cached pin data is already available offline for everyone at no cost; tile packs (the actual map imagery) are the Pro unlock. Ships as a beta at launch to give us time to refine the region-selection and storage UX before making it a headline feature.
 
 ### Pro badge
 
-- Small mark next to the username. Marks you as a supporter.
-- Shows on: profile header, pin detail, comments, follower list, notifications.
-- Map: Pro pins render a subtly different color (TBD, warmer accent, one treatment across the board).
-- No crowns, no gold, no animations.
+A small mark next to the username, shown wherever the profile appears: profile header, pin detail, comments, follower list, notifications. On the map, Pro pins can render with a subtly different color so supporters are visible in context. It's a supporter signal, not a status symbol. Restrained design. No crowns, no gold, no animations.
 
-### Upgrade flow
+### Unlimited Scouting
 
-One tap. RevenueCat surfaces the StoreKit / Play Billing sheet, user confirms, entitlement active.
+Scouting is how users save pins they want to check out later. Free accounts can save up to 10 Scouts at a time. Pro lifts the cap entirely. For users who actively build libraries of places to explore, Pro removes the friction of juggling a saved list.
 
-### Restore purchases
+### Unlimited Trips
 
-Required by Apple. Button in Settings. Auto-attempt on fresh install with the same Apple ID.
+When Trips ships (as a free feature), every account can build up to 3 Trips. Pro removes that cap. Trips link multiple pins into a sequence: the primary way to plan or document a multi-stop journey. Power users shouldn't have to delete old Trips to start new ones.
 
 ## Pricing options
 
