@@ -57,16 +57,27 @@ Scouting is how users save pins they want to check out later. Free accounts can 
 
 When Trips ships (as a free feature), every account can build up to 3 Trips. Pro removes that cap. Trips link multiple pins into a sequence: the primary way to plan or document a multi-stop journey. Power users shouldn't have to delete old Trips to start new ones.
 
-## Pricing options
+## Pricing
 
-**A. Simple supporter** (recommended)
+Keep it simple. Two options; annual comes with a discount.
+
+- **Annual:** $79.99/yr (works out to $6.67/month, billed once a year)
+- **Monthly:** $9.99/mo
+
+Annual saves about 33%. Prices shown are an example anchor, not final.
+
+### Other options under consideration
+
+**A. Simple supporter**
 Annual $39/yr + Founder Lifetime $99 (first 100 buyers or 90 days)
 
-**B. Three-tier**
+**B. Low + founder**
 Monthly $4.99 + Annual $39/yr + Founder Lifetime $99
 
 **C. Founder-first**
 Founder Lifetime $99 uncapped + Annual $49/yr
+
+See [Pricing References](Pricing-References) for how comparable apps in our space price their tiers.
 
 ## Tech
 
