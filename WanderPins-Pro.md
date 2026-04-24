@@ -20,7 +20,7 @@ WanderPins exists to help people share the places they love privately, with peop
 | Pro badge | No | Yes |
 | Data export (GPX / JSON) | Yes | Yes |
 
-**Principle:** users always have offline access to their own content. You never pay to see what you created. Pro extends offline access to your network and to downloadable map imagery.
+**Principle:** users always have offline access to their own content. You never pay to see what you created. Pro extends offline access to everything that isn't yours: network pins, unverified pins, and downloadable map imagery.
 
 
 
@@ -82,6 +82,38 @@ Monthly $4.99 + Annual $39/yr + Founder Lifetime $99
 Founder Lifetime $99 uncapped + Annual $49/yr
 
 See [Pricing References](Pricing-References) for how comparable apps in our space price their tiers.
+
+## Naming
+
+"Pro" is a placeholder. We haven't committed to what this tier is actually called.
+
+### Options on the table
+
+- **Pro.** Industry default. Generic, utility-forward. Used by Trailforks, The Dyrt.
+- **Plus.** Soft, accessible, Apple-family vibe. Used by AllTrails.
+- **Premium.** Corporate-bland, safe. Used by onX, Komoot.
+- **Elite.** Aspirational, hierarchical. Used by onX as its top tier.
+- **Membership.** Community-forward, identity over transaction. Used by onX as an umbrella term.
+- **Subscription.** Neutral, least branded, most honest. Used by Strava.
+- **Supporter.** Direct, mission-aligned. Matches our "user-supported" framing. Unused in the outdoor category.
+- **Catalyst.** Mission-aligned supporter-license pattern. Used by Obsidian.
+
+### What peers do
+
+- **AllTrails:** two tiers, Plus + Peak
+- **Strava:** single tier, just called Subscription
+- **onX Offroad:** Memberships (Premium + Elite)
+- **Trailforks:** Pro (with Outside+ bundle)
+- **The Dyrt:** PRO (all-caps)
+- **Komoot:** Premium
+- **Obsidian:** Catalyst (supporter license)
+- **Signal:** Donation (tiered badges, nonprofit)
+
+### Leaning
+
+Given our "100% user-supported" framing, the names that reinforce it best are **Supporter** or **Membership**. **Plus** is the safest commercial choice. **Pro** stays if we want the utility reading to dominate.
+
+See [Pricing References](Pricing-References) for the full breakdown of each.
 
 ## Tech
 
