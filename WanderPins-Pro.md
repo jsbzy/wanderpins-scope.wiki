@@ -65,7 +65,7 @@ Pro extends the offline experience in three ways, each scoped as its own future 
 
 ### Pro badge (v1)
 
-A small mark next to the username, shown wherever the profile appears: profile header, pin detail, comments, follower list, notifications. Not applied to pins on the map (v1). It's a supporter signal, not a status symbol. Restrained design. No crowns, no gold, no animations. Exact visual to be explored in the emulator, 3 to 4 variants.
+A small mark next to the username, shown wherever the profile appears: profile header, pin detail, comments, follower list, notifications. Not applied to pins on the map (v1). Restrained design. No crowns, no gold, no animations. Exact visual to be explored in the emulator, 3 to 4 variants. Label reads "Pro".
 
 ### Unlimited Scouting (v1)
 
@@ -103,9 +103,24 @@ See [Pricing References](Pricing-References) for how comparable apps in our spac
 
 ## Naming
 
-"Pro" is a placeholder. Current leaning is **Supporter** or **Member** to reinforce the "100% user-supported" framing. Final choice gets made in the emulator by seeing how each reads in the UI (badge label, upgrade CTA, settings row, profile link).
+**Decision (2026-04-24): Pro.** Pro-led hero with the mission demoted to a secondary line. Reasoning: "Supporter" framing read too soft at the top of the screen and obscured what users actually get. Pro reads as a product tier, lets benefits lead, and keeps the mission available in a trust-building supporting sentence. Peer apps in our space (Trailforks, The Dyrt) use Pro; it's the idiom.
 
-### Options on the table
+Phase 1 UX reflects this:
+
+- Screen title: "Upgrade to Pro"
+- H1: "Save every spot. Map every trip."
+- Sub: "Scout without limits. Take your network offline."
+- Mission body (smaller / gray): "WanderPins has no investors and no ads. Pro is what keeps it that way."
+- CTA: "Upgrade"
+- Post-upgrade: "You're Pro." / "Thanks for keeping WanderPins independent."
+- Badge label: Pro
+- Settings / profile entry points: "Upgrade to Pro" / "Manage Pro"
+
+Alternates kept below for future reference only.
+
+### Alternates considered
+
+#### Options on the table
 
 - **Pro.** Industry default. Generic, utility-forward. Used by Trailforks, The Dyrt.
 - **Plus.** Soft, accessible, Apple-family vibe. Used by AllTrails.
@@ -116,7 +131,7 @@ See [Pricing References](Pricing-References) for how comparable apps in our spac
 - **Supporter.** Direct, mission-aligned. Matches our "user-supported" framing. Unused in the outdoor category.
 - **Catalyst.** Mission-aligned supporter-license pattern. Used by Obsidian.
 
-### What peers do
+#### What peers do
 
 - **AllTrails:** two tiers, Plus + Peak
 - **Strava:** single tier, just called Subscription
@@ -168,7 +183,7 @@ During `feature/pro-ux`, `is_pro` is sourced from an `AsyncStorage` flag togglab
 
 | Question | Status | Notes |
 |---|---|---|
-| Tier name (Supporter / Member / Plus / Pro) | Open | Explore in emulator UI |
+| Tier name | Decided | Pro. Locked 2026-04-24 after testing Supporter-led copy. See Naming. |
 | Final pricing (annual and monthly) | Open | $79.99/yr + $9.99/mo is anchor, not locked |
 | Badge visual design | Open | 3 to 4 variants to compare in emulator |
 | "Manage Supporter" destination | Open | RevenueCat hosted page vs. in-app management screen |
