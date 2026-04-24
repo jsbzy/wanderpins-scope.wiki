@@ -35,13 +35,49 @@ Pure utility pitch, no supporter framing. Offline maps is their #1 Pro hook, whi
 
 ## Trailforks Pro
 
-Mountain-biking app (Pinkbike / now Outside Interactive). Pricing hidden behind a sign-in wall so exact current numbers are shifting.
+Mountain-biking app (Pinkbike / Outside Interactive). [trailforks.com/pro](https://trailforks.com/pro)
 
-- **Historical price:** ~$36/yr standalone before being folded into Outside+ bundling.
-- **Features:** offline maps, custom maps, high-res satellite imagery, advanced route planning, ad-free.
-- **Tone:** enthusiast / functional. "Support the app that supports the sport."
-- **No badges, no lifetime.**
-- **Takeaway for us:** their tagline does hint at supporter framing ("support the app that supports the sport"), more than Strava or AllTrails. But feature-gate is still the primary mechanic.
+### Trailforks Pro ($4.49/mo = ~$54/yr, 2-week free trial)
+
+- Unlimited access to 800,000+ trails
+- Full trail details, reports, search, discovery
+- Unlock 3D maps and 3D route previews
+- Global popularity and jumps heatmaps
+- All basemaps and premium map layers
+- Unlimited app regions and offline maps, including Garmin basemaps
+
+### Trailforks Pro + Outside+ ($7.49/mo = ~$90/yr, "BEST VALUE" flag)
+
+Adds: Expert route building with Gaia GPS Premium, MapMyFitness MVP, Outside TV, Snow-Forecast Premium, 10+ Outside publications.
+
+### Takeaway for us
+
+The paid bundle ("BEST VALUE" flag) steers people to Outside+, which is the ecosystem play. Standalone Trailforks Pro at $54/yr sits between AllTrails Plus ($36) and The Dyrt PRO ($60). No supporter framing despite their historical enthusiast tagline. Forces annual (no standalone monthly).
+
+## The Dyrt PRO
+
+Camping-focused app for RVers, overlanders, and campers. **This is the closest direct competitor to WanderPins.** [thedyrt.com/pro](https://thedyrt.com/pro)
+
+- **Price:** $59.99/yr after 7-day free trial. Annual only. "Cancel anytime."
+- **Tagline:** "Get the best campsites with The Dyrt PRO."
+- **Features behind paywall:**
+  - All U.S. RV Parks & Campgrounds
+  - All State & National Parks
+  - Free Camping Collection
+  - RV Trip Planner
+- **Trust signal:** "137,000+ Five Star Reviews" displayed prominently next to the hero image, with a five-star rating graphic. Heavy social proof.
+- **Payment UX:** Google Pay button as the primary CTA. "Total Due Today $0.00" directly beneath. Card option secondary.
+- **Tone:** utility + social proof. Uses "PRO" in all caps. No supporter framing.
+
+### Takeaway for us
+
+The Dyrt is the most apples-to-apples reference point we have. Same audience (off-grid campers), same app model (crowdsourced pins/reviews, offline needs, trip planning). $59.99/yr is the direct-competitor anchor. Our proposed $39/yr undercuts them by ~30%.
+
+Two things worth stealing:
+- **Review count prominent on the paywall screen.** Social proof right next to the ask.
+- **Google Pay / Apple Pay first, card second.** Removes friction from the purchase flow.
+
+One thing to avoid: "PRO" all-caps. Reads loud/shouty and fights a mission-forward voice.
 
 ## Komoot Premium
 
@@ -68,25 +104,44 @@ Mountain-biking app (Pinkbike / now Outside Interactive). Pricing hidden behind 
 
 ## Patterns across all of these
 
-| | Price (annual) | Trial | Tiers | Lifetime | Badges | Supporter framing |
+| | Price (annual) | Name | Trial | Lifetime | Badges | Supporter framing |
 |---|---|---|---|---|---|---|
-| AllTrails Plus | $35.99/yr | 7-day | 2 | No | No | No |
-| AllTrails Peak | $79.99/yr | 7-day | 2 | No | No | No |
-| Strava | $79.99/yr | 30-day | 1 | No | No | No |
-| Trailforks | ~$36/yr | — | 1 | No | No | Soft |
-| Komoot | ~€59.99/yr | — | 1 | No | No | No |
-| Gaia (Outside+) | bundled | — | bundle | No | No | No |
-| Obsidian Catalyst | $25 one-time | — | separate | Yes | Yes | Yes, explicitly |
+| AllTrails Plus | $35.99/yr | Plus | 7-day | No | No | No |
+| AllTrails Peak | $79.99/yr | Peak | 7-day | No | No | No |
+| The Dyrt | $59.99/yr | PRO | 7-day | No | No | No |
+| Trailforks | ~$54/yr | Pro | 14-day | No | No | No |
+| Trailforks + Outside+ | ~$90/yr | bundle | 14-day | No | No | No |
+| Strava | $79.99/yr | Subscription | 30-day | No | No | No |
+| Komoot | ~€59.99/yr | Premium | — | No | No | No |
+| Gaia (Outside+) | bundled | — | — | No | No | No |
+| Obsidian Catalyst | $25 one-time | Catalyst | — | Yes | Yes | Yes, explicitly |
 
-## What this suggests for WanderPins Pro
+### Naming convention is split
 
-1. **Outdoor apps don't do supporter tiers.** Our mission-forward framing is genuinely differentiated in our category. AllTrails, Strava, Komoot all do pure feature-gate utility pitches. Trailforks hints at it but doesn't commit.
-2. **Obsidian's model is the spiritual match.** Split "support the project" from "useful services." One is identity, one is utility.
-3. **Price anchors:** $35.99/yr (AllTrails Plus) is the low anchor; $79.99/yr (Strava, AllTrails Peak) is the high anchor. Our proposed $39/yr sits comfortably at the low end, implying value for money and accessibility.
-4. **Trial norm:** 7 to 30 days is table stakes. Free trial is almost universal. If we don't offer one, we're unusual in the category.
-5. **UX details worth stealing:** AllTrails' three-beat trial timeline ("Today / Day 5 reminder / Day 7 charged") is disarmingly honest and helpful. We can apply the same clarity to renewals even without a trial.
-6. **Founder Lifetime at $99** is high vs Obsidian's $25 Catalyst but below AllTrails Peak annual. Feels defensible for a lifetime price if we keep the 100-buyer or 90-day cap tight.
-7. **Tier counts:** most outdoor apps are single-tier. AllTrails is the exception with Plus + Peak. For us, sticking with one Pro tier at launch keeps the story simple. Adding a second tier later (e.g., a Supporter / Pro split) is the Obsidian move.
+No dominant convention in the outdoor category:
+
+- **Plus** (AllTrails) — soft, accessible
+- **Peak** (AllTrails) — branded, poetic
+- **Pro** (Trailforks, The Dyrt) — generic, utility-forward
+- **Subscription** (Strava) — neutral, least branded
+- **Premium** (Komoot) — corporate-bland
+- **Catalyst** (Obsidian) — mission-aligned (supporter license)
+
+We have real freedom on naming. See the Pro page for what we choose.
+
+## What this suggests for us
+
+1. **The Dyrt is the closest direct comp at $59.99/yr.** Same audience, same app model (crowdsourced camping data, offline needs, trip planning). Our proposed $39/yr undercuts them by ~30%, which is a deliberate positioning choice: accessibility + supporter framing.
+2. **Outdoor apps don't do supporter tiers.** Our mission-forward framing is genuinely differentiated. The Dyrt, AllTrails, Strava, Komoot all do pure feature-gate utility pitches. Obsidian Catalyst is the only one doing what we want to do, and they're not even in our category.
+3. **Price anchors:** $35.99 (AllTrails Plus) is low. $59.99 (The Dyrt) is mid. $79.99 (Strava / AllTrails Peak) is high. Our $39/yr sits at the accessible end.
+4. **Trial is universal.** Everyone offers 7–30 days. If we don't, we're unusual. Worth strongly considering a 7-day or 14-day trial.
+5. **Naming convention is wide open.** Pro, Plus, Premium, Subscription, Peak, Catalyst are all in use. We can pick whatever fits our story.
+6. **UX details worth stealing:**
+   - **AllTrails' trial timeline** ("Today / Day 5 reminder / Day 7 charged") — disarmingly honest three-beat.
+   - **The Dyrt's review count** on the paywall screen — social proof right next to the ask.
+   - **Google Pay / Apple Pay first** as primary CTA (The Dyrt pattern).
+7. **Founder Lifetime at $99** is high vs Obsidian's $25 Catalyst but below AllTrails Peak annual. Defensible for a lifetime if we keep the 100-buyer or 90-day cap tight.
+8. **Tier counts:** most outdoor apps are single-tier. AllTrails is the exception with Plus + Peak. Trailforks has a "with Outside+" bundle. For us, one tier at launch keeps the story simple. The Obsidian-style split (Supporter one-time + Pro annual) is a later move.
 
 ## Open question
 
