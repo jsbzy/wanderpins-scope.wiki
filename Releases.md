@@ -1,5 +1,13 @@
 # Releases
 
-What we're building and in what order.
+What we're building and in what order. See [Roadmap](Roadmap) for Now / Next / Later at a glance.
 
-See [Roadmap](Roadmap) for the list at a glance. Active releases get their own page; queued ones stay as bullets on Roadmap until they get close.
+## Active
+
+- **[Scout Pins](Scout-Pins)** — shipping this week
+- **[WanderPins Pro](WanderPins-Pro)** — next up
+- **[Engagement Loop](Engagement-Loop)** — after Pro
+
+Page per active thing. Queued items live as bullets on [Roadmap](Roadmap) until they move up.
+
+Kanban: [Projects →](https://github.com/jsbzy/wanderpins-scope/projects)
