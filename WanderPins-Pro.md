@@ -38,7 +38,7 @@ All four touchpoints open the same Pro screen: the three pricing options, purcha
 
 ### Offline experience
 
-Your own pins always work offline. That's core to "you own your data" — you should never need to pay to access what you created.
+Your own pins always work offline. That's core to "you own your data." You should never need to pay to access what you created.
 
 Pro extends the offline experience in two ways:
 
