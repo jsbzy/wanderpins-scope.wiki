@@ -59,7 +59,9 @@ When Trips ships (as a free feature), every account can build up to 3 Trips. Pro
 
 ## Pricing
 
-Keep it simple. Two options; annual comes with a discount.
+Keep it simple. Two options; annual comes with a discount. 
+
+EXAMPLE [AllTrails Anchor]
 
 - **Annual:** $79.99/yr (works out to $6.67/month, billed once a year)
 - **Monthly:** $9.99/mo ($119.88/yr if paid monthly)
