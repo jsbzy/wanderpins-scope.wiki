@@ -15,6 +15,7 @@ WanderPins exists to help people share the places they love privately, with peop
 | Trips (when Trips ships) | 3 max | Unlimited |
 | Your own pins, offline | Yes | Yes |
 | Your network's pins, offline | No | Yes |
+| Unverified pins, offline | No | Yes |
 | Downloadable map tile packs | No | Yes (beta) |
 | Pro badge | No | Yes |
 | Data export (GPX / JSON) | Yes | Yes |
@@ -40,9 +41,10 @@ All four touchpoints open the same Pro screen: the three pricing options, purcha
 
 Your own pins always work offline. That's core to "you own your data." You should never need to pay to access what you created.
 
-Pro extends the offline experience in two ways:
+Pro extends the offline experience in three ways:
 
 - **Your network's pins cached offline.** See the pins your friends have shared with you even when cell service drops. Free accounts need a connection to load network content.
+- **Unverified pins cached offline.** See the external scout-data layer (BLM, USFS, Crown Land, Mexican overlanding corridors) offline when you're exploring somewhere new without signal.
 - **Downloadable map tile packs.** Select a region, download the map imagery, use the full map offline anywhere. Ships as beta at launch to give us time to refine the region-selection and storage UX.
 
 ### Pro badge
