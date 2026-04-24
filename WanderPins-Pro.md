@@ -4,10 +4,7 @@
 
 ## Overview
 
-- **Paid supporter tier.** Closer to Strava or Obsidian Catalyst than Yelp Premium.
-- **Real utility, not just a badge.** Offline maps ship day one.
-- **Three unlocks:** offline maps, a visible Pro badge, no caps on Scouting or Trips.
-- **Annual + lifetime pricing.** No monthly.
+WanderPins Pro is a paid supporter tier. It unlocks offline maps, a visible Pro badge, and unlimited Scouting and Trips. Pricing is annual or lifetime.
 
 ## Free vs Pro
 
