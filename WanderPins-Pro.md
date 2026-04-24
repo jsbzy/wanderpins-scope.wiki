@@ -4,7 +4,7 @@
 
 ## Overview
 
-WanderPins exists to help people share the places they love privately, with people they trust. It's 100% user-supported. No investors, no advertisers. Subscribing to Pro keeps it that way, and gives you offline access to your network's pins, downloadable map regions, a visible Pro badge, and unlimited Scouting and Trips, with more landing over time.
+WanderPins is private travel pins you share with people you trust. It's 100% user-supported. No investors, no advertisers. Subscribing to Pro keeps it that way, and gives you offline access to your network's pins, downloadable map regions, a visible Pro badge, and unlimited Scouting and Trips, with more landing over time.
 
 ## Free vs Pro
 

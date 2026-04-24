@@ -1,6 +1,6 @@
 # Roadmap
 
-Pitch: _the private travel journal you share with people you trust._
+Pitch: _private travel pins you share with people you trust._
 
 Users today: 20–100. #1 pains: empty map, confusing onboarding. Core unlock: the engagement loop.
 

@@ -2,7 +2,7 @@
 
 Shared working doc. Short notes, always in progress.
 
-The pitch: _the private travel journal you share with people you trust._
+The pitch: _private travel pins you share with people you trust._
 
 ## Right now
 
