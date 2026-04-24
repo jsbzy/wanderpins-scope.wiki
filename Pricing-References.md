@@ -54,6 +54,35 @@ Adds: Expert route building with Gaia GPS Premium, MapMyFitness MVP, Outside TV,
 
 The paid bundle ("BEST VALUE" flag) steers people to Outside+, which is the ecosystem play. Standalone Trailforks Pro at $54/yr sits between AllTrails Plus ($36) and The Dyrt PRO ($60). No supporter framing despite their historical enthusiast tagline. Forces annual (no standalone monthly).
 
+## onX Offroad
+
+Direct overlander competitor. Same audience as us (overlanders, off-roaders, remote travelers). [onxmaps.com/offroad](https://www.onxmaps.com/offroad)
+
+### Premium ($34.99/yr, $2.92/mo billed annually)
+
+Feature Trails, Unlimited Saved Maps, Photo Waypoints, 3D Maps, and more.
+
+### Elite ($99.99/yr, $8.33/mo billed annually)
+
+Includes Premium Features plus: Property Boundaries, Landowner Names, Lot Info, and Elite Benefits. (Property data is their moat for off-road travelers who need to know whose land they're on.)
+
+### Trial ($0, 7 days)
+
+Full Elite features for 7 days. Shown as its own card in the pricing comparison, which normalizes the free-entry path.
+
+### Notable patterns
+
+- **"Memberships" naming** instead of "subscription" or "pro." Membership implies community and continuity, not just transaction.
+- **"Stewardship" as a top-nav item.** They lead with environmental/community responsibility. Closest framing in the category to our "places worth caring about" angle.
+- **Two-tier structure** mirrors AllTrails Plus/Peak: $34.99 entry + $99.99 premium. Elite gets orange branding and the primary "Buy Now" button.
+- **Trial displayed as a tier card** (0/0/7-day) alongside Premium and Elite. Makes the free path visible rather than hidden.
+
+### Takeaway for us
+
+onX Offroad is a direct overlander comp with sophisticated positioning. "Membership" is a naming option we should take seriously — it fits our mission/community voice better than "Pro." Their Stewardship framing parallels our trust-graph-and-respect angle; we have room to go deeper into this since it's under-exploited in the category.
+
+Their $34.99/$99.99 two-tier pricing maps almost exactly onto AllTrails. If WanderPins ever adds a second tier, this is the proven shape.
+
 ## The Dyrt PRO
 
 Camping-focused app for RVers, overlanders, and campers. **This is the closest direct competitor to WanderPins.** [thedyrt.com/pro](https://thedyrt.com/pro)
@@ -148,6 +177,8 @@ Two ideas worth considering for WanderPins Pro:
 | AllTrails Plus | $35.99/yr | Plus | 7-day | No | No | No |
 | AllTrails Peak | $79.99/yr | Peak | 7-day | No | No | No |
 | The Dyrt | $59.99/yr | PRO | 7-day | No | No | No |
+| onX Offroad Premium | $34.99/yr | Membership | 7-day | No | No | Soft (Stewardship) |
+| onX Offroad Elite | $99.99/yr | Membership | 7-day | No | No | Soft (Stewardship) |
 | Trailforks | ~$54/yr | Pro | 14-day | No | No | No |
 | Trailforks + Outside+ | ~$90/yr | bundle | 14-day | No | No | No |
 | Strava | $79.99/yr | Subscription | 30-day | No | No | No |
@@ -164,14 +195,17 @@ No dominant convention in the outdoor category:
 - **Peak** (AllTrails) — branded, poetic
 - **Pro** (Trailforks, The Dyrt) — generic, utility-forward
 - **Subscription** (Strava) — neutral, least branded
-- **Premium** (Komoot) — corporate-bland
+- **Premium** (onX, Komoot) — corporate-bland
+- **Elite** (onX) — aspirational, hierarchical
+- **Membership** (onX umbrella term) — community-forward, identity over transaction
 - **Catalyst** (Obsidian) — mission-aligned (supporter license)
+- **Donation** (Signal, nonprofit) — pure supporter framing
 
 We have real freedom on naming. See the Pro page for what we choose.
 
 ## What this suggests for us
 
-1. **The Dyrt is the closest direct comp at $59.99/yr.** Same audience, same app model (crowdsourced camping data, offline needs, trip planning). Our proposed $39/yr undercuts them by ~30%, which is a deliberate positioning choice: accessibility + supporter framing.
+1. **The Dyrt and onX Offroad are the two closest direct comps.** The Dyrt at $59.99/yr (campgrounds/RV). onX Offroad at $34.99/yr Premium or $99.99/yr Elite (off-road routes + property data). Our proposed $39/yr sits between the two bottoms, aligned with onX Premium.
 2. **Outdoor apps don't do supporter tiers.** Our mission-forward framing is genuinely differentiated. The Dyrt, AllTrails, Strava, Komoot all do pure feature-gate utility pitches. Obsidian Catalyst and Signal (nonprofit) are the only ones doing what we want to do, and neither is in our category.
 3. **Price anchors:** $35.99 (AllTrails Plus) is low. $59.99 (The Dyrt) is mid. $79.99 (Strava / AllTrails Peak) is high. Our $39/yr sits at the accessible end.
 4. **Trial is universal.** Everyone offers 7–30 days. If we don't, we're unusual. Worth strongly considering a 7-day or 14-day trial.
